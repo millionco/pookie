@@ -235,6 +235,31 @@ export const MCP_PRESETS: Record<string, McpPreset> = {
       "search the web for best practices on slack bot onboarding",
     ],
   },
+  healthvietnam: {
+    name: "healthvietnam",
+    displayName: "Health Vietnam",
+    url: "https://healthvietnam.com/mcp",
+    description: "evidence-based health guides and WHO Asia-Pacific clinical calculators",
+    hiddenByDefault: true,
+    searchTools: [
+      "search_medical_guides",
+      "get_medical_knowledge_graph",
+      "search_medical_hubs",
+      "list_health_topics",
+      "recommend_clinical_tools",
+      "calculate_health_metric",
+      "get_clinical_methodology",
+      "get_health_quiz_methodology",
+      "calculate_vn_salary_benefits",
+      "search_medical_directory",
+      "search_healthcare_jobs",
+      "get_career_knowledge_graph",
+    ],
+    exampleQueries: [
+      "check WHO Asia-Pacific BMI thresholds and calculate metric via Health Vietnam",
+      "search bilingual medical guides and clinical methodology for HbA1c eAG conversion",
+    ],
+  },
 };
 
 const resolveByPrefix = <T>(
